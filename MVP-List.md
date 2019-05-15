@@ -12,7 +12,7 @@ Middle is a Medium.com clone that lets users be the author of their own articles
 * Logged in users can edit their own articles
 ### 4. Comments on Articles (05/20/2019, 1 days)
 * Logged in users can leave responses to articles
-### 5. Follows and Feed (05/21/2019, 1 
+### 5. Follows and Feed (05/21/2019, 1 day)
 * Users have a feed of articles based on which other users they 
 * Users have a public profile of the articles they've authored
 * Users can be followed by other users

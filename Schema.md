@@ -37,7 +37,20 @@
 
 * `user_id` references `users`
 * `article_id` references `articles`
-* index on [`:article_id`, `:user_id`]
+* index on `[:article_id, :user_id]`
 * index on `:user_id`
 
+## `claps`
+| column name | data type | details                                                   |
+|-------------|-----------|-----------------------------------------------------------|
+| id          | integer   | not null, primary key                                     |
+| user_id     | integer   | not null, indexed, foreign key                            |
+| likable     | integer   | polymorphic, foreign key (either an article or a comment) |
+| created_at  | datetime  | not null                                                  |
+| updated_at  | datetime  | not null                                                  |
+
+* `user_id` references `users`
+* `likable` references either `articles` or `comments`
+* index on `[:likable, :user_id], unique: true`
+* index on `:user_id, unique true`
 

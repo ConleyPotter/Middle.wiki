@@ -11,15 +11,15 @@ Middle is a Medium.com clone that lets users be the author of their own articles
 * Users can view their own articles
 * Logged in users can edit their own articles
 * Anyone (Users) can view other any Article
-### 4. Comments on Articles (05/25/2019, 1 days)
+### 4. Comments on Articles (05/25/2019, 2 days)
 * Logged in users can leave responses to articles
-### 5. Claps (05/27/2019, 1 days)
+### 5. Claps (05/27/2019, 2 days)
 * Users can add claps to another user's story
 * The clap count is displayed for each article
-### 6. Follows and Feed (05/29/2019, 1 day)
+### 6. Follows and Feed (05/29/2019, 2 day)
 * Users have a feed of articles based on which other users they follow
 * Users have a public profile of the articles they've authored
 * Users can be followed by other users
-### 7. Production README (05/30/2019, 0.5 days)
+### 7. Production README (05/30/2019, 1 days)
 ### 8. BONUS: User search
 * Users can search for other users through text to see that user's profile and written articles

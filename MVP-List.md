@@ -6,7 +6,7 @@ Middle is a Medium.com clone that lets users be the author of their own articles
 * Users can sign up, sign in, log in
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (writing articles, clapping, commenting)
-### 3. Articles (05/23/2019, 1 days)
+### 3. Articles (05/23/2019, 2 days)
 * Logged in users can write articles
 * Users can view their own articles
 * Logged in users can edit their own articles

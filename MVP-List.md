@@ -3,7 +3,7 @@ Middle is a Medium.com clone that lets users be the author of their own articles
 ### 1. Hosting on Heroku (5/20/2019)
 
 ### 2. New account creation, login, and guest/demo login (5/21/2019, 2 days)
-* Users can sign up, sign in, log 
+* Users can sign up, sign in, log in
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (writing articles, clapping, commenting)
 ### 3. Articles (05/23/2019, 1 days)

@@ -3,7 +3,7 @@
 
 # API Endpoints
 ## `users`
-* `GET /api/users` - returns the user information of displayed articles and for the (BONUS) user search feature
+* `GET /api/users/:userId` - returns the user information of displayed articles and for the (BONUS) user search feature
 * `POST /api/users` - sign up
 
 ## `session`

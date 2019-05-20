@@ -19,7 +19,7 @@
 
 ## `comments`
 * `GET /api/articles/:article_id/comments` - returns the comments for a particular article
-* `POST /api/comments` - creates a comment
+* `POST /api/articles/:article_id/comments` - creates a comment
 * `PATCH /api/comments/:id` - edit a comment
 * `DELETE /api/comments/:id` - remove a comment
 

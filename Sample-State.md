@@ -70,17 +70,20 @@
           1: {
             id: 1,
             authorId: 2,
-            body: "this is a comment"
+            body: "this is a comment",
+            article_id: 3
           },
           2: {
             id: 2,
             authorId: 1,
-            body: "this is a comment"
+            body: "this is a comment",
+            article_id: 2
           },
           3: {
             id: 3,
             authorId: 3,
-            body: "this is a comment"
+            body: "this is a comment",
+            article_id: 1
           },
         },
       },

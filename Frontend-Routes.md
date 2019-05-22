@@ -8,14 +8,14 @@ These routes will render components in between the `NavBar` and `Footer`
 Note: Any word preceded by a ':' is a wildcard.
 * `"/"`
     * `Login` Modal
-    * `FeaturedStories`
-        * `StoryIndexItem`
-    * `StoryIndex`
-        * `StoryIndexItem`
-    * `PopularStories`
-        * `StoryIndexItem`
+    * `FeaturedArticles`
+        * `ArticleIndexItem`
+    * `ArticleIndex`
+        * `ArticleIndexItem`
+    * `PopularArticles`
+        * `ArticleIndexItem`
     * `PersonalFeed`
-        * `StoryIndexItem`
+        * `ArticleIndexItem`
     * `SignupComponent` for when a user isn't logged in
 * `/signup`
     * `Login` Modal

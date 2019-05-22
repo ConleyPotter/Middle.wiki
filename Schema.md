@@ -26,7 +26,6 @@
 | updated_at  | datetime  | not null                       |
 
 * `user_id` references `users`
-* `article_id` references `articles`
 * index on `[:article_id, :user_id]`
 * index on `:user_id`
 

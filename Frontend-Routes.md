@@ -21,15 +21,15 @@ Note: Any word preceded by a ':' is a wildcard.
     * `Login` Modal
     * SignUp
     * Splash
-* `stories/new`
-    * `StoryEditor`
-* `/stories/:storyId`
-    * `StoryShow`
-* `/stories/:storyId/edit`
-    * `StoryEditor`
-* `/comments/new`
+* `articles/new`
+    * `ArticleEditor`
+* `/articles/:articleId`
+    * `ArticleShow`
+* `/articles/:articleId/edit`
+    * `ArticleEditor`
+* `articles/:articleId/comments/new`
     * ResponseForm
-* `/comments/:commentId/edit`
+* `articles/:articleId/comments/:commentId/edit`
     * ResponseForm
 * `users/:userId`
     * `Profile`
